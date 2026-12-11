@@ -1,3 +1,4 @@
+# Measurement of Energy using Single phase Energy Meter 
 # Aim:
 To measure energy using Single Phase Energy Meter
 
@@ -29,7 +30,12 @@ Step 9: Click on   PRINT  button to print the webpage.
 
 Step 10: Click on   RESET  button to refresh the webpage.
 
+
+
+
+
 ## FORMULA
+
 Actual Energy (A) = 
 V*I*T /1000     kw-hr
 
@@ -44,18 +50,12 @@ Enter the no. of times Green LED blinks in 1min(Meter Counter):
 
 ## Circuit Connection Diagram with Tabulation 
 
-<img width="1103" height="478" alt="image" src="https://github.com/user-attachments/assets/5ff90202-b4f0-4469-875e-1ab888ab7ba6" />
+<img width="1103" height="478" alt="image" src="https://github.com/user-attachments/assets/1c1275e5-8275-4928-8c74-5a0eb666ccb9" />
 
-## Output Waveform
+## Output
 
-
-
+<img width="894" height="490" alt="eng" src="https://github.com/user-attachments/assets/da81298a-a1e0-46f7-a4e0-12abd3da4d9f" />
 
 ## Result
 
-
-
-
-
-
-
+To measure energy using Single Phase Energy Meter is successfull completed.
